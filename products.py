@@ -1,6 +1,6 @@
 
 import sys
-danuu
+
 def calculate_total(prices):
     return sum(prices)
 
